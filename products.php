@@ -29,7 +29,7 @@
 
       // for pagination purposes
       // page is the current page, if there's nothing set, default is page 1
-      $page = isset($_GET['page']) ? $_GET['page'] : 1;
+      $page = isset($_GET['page']) ? max(1, (int)$_GET['page']) : 1;
       // set records or rows of data per page
       $records_per_page = 6;
       // calculate for the query LIMIT clause
